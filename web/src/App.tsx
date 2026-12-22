@@ -31,7 +31,7 @@ function Backdrop() {
 type Lang = 'en' | 'zh'
 
 const ABOUT_SPOKEN_TEXT =
-  "Hello, I'm Devashish Srivastava, a Software Developer specializing in Generative AI, LLMs, RAG, and Machine Learning. I build intelligent applications and scalable backend systems, combining software engineering with artificial intelligence to solve real-world challenges."
+  "I'm Devashish — a Software Developer passionate about Generative AI, LLMs and RAG. I build with Python, FastAPI, Node.js and LangChain, focusing on AI-powered applications and scalable backend systems. I enjoy turning complex ideas into reliable, real-world products."
 
 const COPY = {
   en: {
